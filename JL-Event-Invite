@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HackYourFuture Workshop Invitation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      margin: 0;
+      padding:0;
+    }
+
+    .invite {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      border: 2px solid #00466E;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #00466E;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #191970;
+      margin-top: 0;
+    }
+
+    p {
+      color: #333333;
+      margin: 10px 0;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      background-color: #e6f2ff;
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    .rsvp-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #00466E;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    
+    .rsvp-button:hover {
+      background-color: #191970;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.9em;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+  <div class="invite">
+    <h1>HackYourFuture Workshop</h1>
+    <h2>Learn, Code & Grow</h2>
+    <p><strong>Date:</strong> Saturday, December 6, 2025</p>
+    <p><strong>Time:</strong> 10:00 AM – 4:00 PM</p>
+    <p><strong>Location:</strong> Brussels, Belgium</p>
+
+    <p>Join us for a full-day workshop where you'll learn the basics of web development, meet fellow aspiring developers, and get inspired to build your future in tech!</p>
+
+    <h3>Guest Speakers</h3>
+    <ul>
+      <li>Maria López – Frontend Developer</li>
+      <li>Carlos López – Backend Engineer</li>
+      <li>Sophie López – UX Designer</li>
+    </ul>
+
+    <a href="#" class="rsvp-button">RSVP Now</a>
+
+    <footer>
+      Develop by José López
+    </footer>
+  </div>
+</body>
+</html>
+
